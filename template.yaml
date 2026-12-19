@@ -66,19 +66,19 @@ Resources:
           Properties: { ApiId: !Ref HttpApi, Method: GET, Path: /state }
         Claim:
           Type: HttpApi
-          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: /bundles/{id}/claim }
+          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: "/bundles/{id}/claim" }
         Release:
           Type: HttpApi
-          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: /bundles/{id}/release }
+          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: "/bundles/{id}/release" }
         Deliver:
           Type: HttpApi
-          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: /bundles/{id}/deliver }
+          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: "/bundles/{id}/deliver" }
         Retarget:
           Type: HttpApi
-          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: /bundles/{id}/retarget }
+          Properties: { ApiId: !Ref HttpApi, Method: POST, Path: "/bundles/{id}/retarget" }
         UpdateNeeds:
           Type: HttpApi
-          Properties: { ApiId: !Ref HttpApi, Method: PUT, Path: /shelters/{id}/needs }
+          Properties: { ApiId: !Ref HttpApi, Method: PUT, Path: "/shelters/{id}/needs" }
 
   ApiFunctionLogs:
     Type: AWS::Logs::LogGroup

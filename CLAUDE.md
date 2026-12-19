@@ -40,13 +40,14 @@ scripts/race.sh      fires two concurrent claims at the live API
 | `make deploy-api` | `sam build && sam deploy` |
 | `make deploy-web` | `next build`, zip `web/out`, deploy to the Amplify app from the stack outputs |
 | `make race` | `scripts/race.sh`: two concurrent claims on one bundle; expect one 200 and one 409 |
+| `make run-api` | run the API on :8080 against DynamoDB Local |
 | `make lint` | `go vet ./...`, `sam validate --lint`, `npm run lint` |
 
 ## Data model (single table)
 | Entity | PK | SK | GSI1PK / GSI1SK |
 |---|---|---|---|
 | Collection point | `POINT#<id>` | `META` | `POINT` / id |
-| Bundle | `POINT#<pointId>` | `BUNDLE#<id>` | `BUNDLE` / id |
+| Bundle | `BUNDLE#<id>` | `META` | `BUNDLE` / `<pointId>#<id>` |
 | Shelter | `SHELTER#<id>` | `META` | `SHELTER` / id |
 | Idempotency record | `IDEM#<key>` | `IDEM` | n/a (`ttl` attribute, 24 h) |
 
@@ -80,3 +81,9 @@ Errors are always `{"code": "...", "message": "...", "details": {...}}`.
   - Errors must be plain language ("Asha already claimed this bundle").
 - Keep it small: anything that isn't in the demo video doesn't earn points. Prefer cutting a feature to shipping it half-broken.
 - Git: small real commits (history must match the event dates). **Never add Claude or any AI as co-author**, and no "Generated with" lines in commits or PRs.
+
+## Deployed (ap-south-1, stack `blanket-run`)
+- API: https://kvldjize9k.execute-api.ap-south-1.amazonaws.com
+- Web: https://main.d3njc02i4sbjp5.amplifyapp.com (Amplify app `d3njc02i4sbjp5`)
+- `make outputs` prints these from CloudFormation.
+- Gotcha: in `template.yaml` flow maps, quote paths with `{id}`.

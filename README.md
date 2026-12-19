@@ -4,7 +4,7 @@
 
 Built for **WINTER HACKS** (WeMakeDevs x AWS Builder Center), December 2026.
 
-> 🎥 Demo video: _YouTube link: TODO_  ·  🌐 Live app: _Amplify URL: TODO_  ·  📝 [Writeup](WRITEUP.md)
+> 🎥 Demo video: _YouTube link: coming soon_  ·  🌐 Live app: https://main.d3njc02i4sbjp5.amplifyapp.com (frontend deploying Dec 20)  ·  📝 [Writeup](WRITEUP.md)
 
 ## The problem
 During a North-India cold wave, relief groups collect blankets and jackets at a handful of drop points and run them to night shelters. Coordination happens over WhatsApp, which causes three problems:
@@ -61,7 +61,7 @@ If two requests race, DynamoDB serialises them. The loser's transaction is cance
 | Entity | PK | SK | GSI1PK / GSI1SK |
 |---|---|---|---|
 | Collection point | `POINT#<id>` | `META` | `POINT` / id |
-| Bundle | `POINT#<pointId>` | `BUNDLE#<id>` | `BUNDLE` / id |
+| Bundle | `BUNDLE#<id>` | `META` | `BUNDLE` / `<pointId>#<id>` |
 | Shelter | `SHELTER#<id>` | `META` | `SHELTER` / id |
 | Idempotency record | `IDEM#<key>` | `IDEM` | n/a (TTL 24 h) |
 
