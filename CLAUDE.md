@@ -42,6 +42,7 @@ scripts/race.sh      fires two concurrent claims at the live API
 | `make race` | `scripts/race.sh`: two concurrent claims on one bundle; expect one 200 and one 409 |
 | `make run-api` | run the API on :8080 against DynamoDB Local |
 | `make lint` | `go vet ./...`, `sam validate --lint`, `npm run lint` |
+| `make dev-db` + `make run-api` + `npm --prefix web run dev` | full local stack (set `NEXT_PUBLIC_API_URL` in `web/.env.local`) |
 
 ## Data model (single table)
 | Entity | PK | SK | GSI1PK / GSI1SK |

@@ -4,7 +4,7 @@
 
 Built for **WINTER HACKS** (WeMakeDevs x AWS Builder Center), December 2026.
 
-> 🎥 Demo video: _YouTube link: coming soon_  ·  🌐 Live app: https://main.d3njc02i4sbjp5.amplifyapp.com (frontend deploying Dec 20)  ·  📝 [Writeup](WRITEUP.md)
+> 🎥 Demo video: _YouTube link: coming soon_  ·  🌐 Live app: https://main.d3njc02i4sbjp5.amplifyapp.com  ·  📝 [Writeup](WRITEUP.md)
 
 ## The problem
 During a North-India cold wave, relief groups collect blankets and jackets at a handful of drop points and run them to night shelters. Coordination happens over WhatsApp, which causes three problems:
