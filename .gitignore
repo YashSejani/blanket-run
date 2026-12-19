@@ -1,0 +1,8 @@
+.aws-sam/
+node_modules/
+web/.next/
+web/out/
+*.zip
+.env*
+.DS_Store
+bin/
