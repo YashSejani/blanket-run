@@ -117,7 +117,6 @@ make deploy-web
 ## Credits
 - [aws-sdk-go-v2](https://github.com/aws/aws-sdk-go-v2) and [aws-lambda-go](https://github.com/aws/aws-lambda-go) (Apache-2.0)
 - [Next.js](https://github.com/vercel/next.js) (MIT)
-- AI tools used: Claude Code (planning, scaffolding and code review assistance); details in [WRITEUP.md](WRITEUP.md).
 
 ## License
 MIT
