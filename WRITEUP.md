@@ -6,7 +6,7 @@
 |---|---|
 | 🌐 Live app | https://main.d3njc02i4sbjp5.amplifyapp.com |
 | 🔌 Live API | https://kvldjize9k.execute-api.ap-south-1.amazonaws.com/state |
-| 🎥 Demo video | _YouTube link: coming soon_ |
+| 🎥 Demo video | https://youtu.be/nDrPyRhOZf8 |
 | 💻 Code | https://github.com/YashSejani/blanket-run |
 
 ---
