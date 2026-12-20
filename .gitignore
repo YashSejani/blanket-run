@@ -7,3 +7,7 @@ web/out/
 .DS_Store
 bin/
 .claude/
+
+# demo video: only the final MP4 is tracked
+video/*
+!video/blanket-run-demo.mp4
